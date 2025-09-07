@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Todo Demo</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Todo Demo</h1>
+      <form id="add-form" autocomplete="off">
+        <input id="todo-input" type="text" placeholder="What needs doing?" maxlength="200" />
+        <button type="submit">Add</button>
+      </form>
+      <section class="stats">
+        <span id="count-total">0</span> total · <span id="count-done">0</span> done
+      </section>
+      <ul id="todo-list" class="todos" aria-live="polite"></ul>
+    </main>
+    <script src="/static/app.js" type="module"></script>
+  </body>
+</html>
